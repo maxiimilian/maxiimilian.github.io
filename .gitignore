@@ -1,0 +1,2 @@
+# Build output: GitHub Actions builds and deploys the site (.github/workflows/hugo.yml)
+/docs/
