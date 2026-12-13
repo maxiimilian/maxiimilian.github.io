@@ -1,0 +1,371 @@
+[
+  {
+    "DOI": "10.1063/5.0076427",
+    "author": [
+      {
+        "family": "Pierzyna",
+        "given": "Maximilian"
+      },
+      {
+        "family": "Burzynski",
+        "given": "David A."
+      },
+      {
+        "family": "Bansmer",
+        "given": "Stephan E."
+      },
+      {
+        "family": "Semaan",
+        "given": "Richard"
+      }
+    ],
+    "container-title": "Physics of Fluids",
+    "id": "pierzyna2021",
+    "issue": "12",
+    "issued": {
+      "date-parts": [
+        [
+          2021,
+          12
+        ]
+      ]
+    },
+    "keyword": "selected",
+    "title": "Data-driven splashing threshold model for drop impact on dry smooth surfaces",
+    "type": "article-journal",
+    "volume": "33"
+  },
+  {
+    "DOI": "10.1364/OL.492652",
+    "author": [
+      {
+        "family": "Pierzyna",
+        "given": "Maximilian"
+      },
+      {
+        "family": "Saathof",
+        "given": "Rudolf"
+      },
+      {
+        "family": "Basu",
+        "given": "Sukanta"
+      }
+    ],
+    "container-title": "Optics Letters",
+    "id": "pierzyna2023a",
+    "issue": "17",
+    "issued": {
+      "date-parts": [
+        [
+          2023,
+          9
+        ]
+      ]
+    },
+    "keyword": "selected",
+    "title": "$\\Pi$-ML: A dimensional analysis-based machine learning parameterization of optical turbulence in the atmospheric surface layer",
+    "title-short": "$\\Pi$-ML",
+    "type": "article-journal",
+    "volume": "48"
+  },
+  {
+    "DOI": "10.1117/12.2680997",
+    "author": [
+      {
+        "family": "Pierzyna",
+        "given": "Maximilian"
+      },
+      {
+        "family": "Saathof",
+        "given": "Rudolf"
+      },
+      {
+        "family": "Basu",
+        "given": "Sukanta"
+      }
+    ],
+    "container-title": "Proceedings of environmental Effects on Light Propagation and Adaptive Systems VI",
+    "id": "pierzyna2023b",
+    "issued": {
+      "date-parts": [
+        [
+          2023,
+          10
+        ]
+      ]
+    },
+    "page": "185-191",
+    "publisher": "SPIE",
+    "title": "A multi-physics ensemble modeling framework for reliable $C_n^2$ estimation",
+    "type": "paper-conference",
+    "volume": "12731"
+  },
+  {
+    "DOI": "10.1364/AO.519942",
+    "author": [
+      {
+        "family": "Pierzyna",
+        "given": "Maximilian"
+      },
+      {
+        "family": "Hartogensis",
+        "given": "Oscar"
+      },
+      {
+        "family": "Basu",
+        "given": "Sukanta"
+      },
+      {
+        "family": "Saathof",
+        "given": "Rudolf"
+      }
+    ],
+    "container-title": "Applied Optics",
+    "id": "pierzyna2024",
+    "issue": "16",
+    "issued": {
+      "date-parts": [
+        [
+          2024,
+          6
+        ]
+      ]
+    },
+    "keyword": "selected",
+    "title": "Intercomparison of flux, gradient, and variance-based optical turbulence ($C_n^2$) parameterizations",
+    "type": "article-journal",
+    "volume": "63"
+  },
+  {
+    "DOI": "10.1175/AIES-D-24-0076.1",
+    "author": [
+      {
+        "family": "Pierzyna",
+        "given": "Maximilian"
+      },
+      {
+        "family": "Basu",
+        "given": "Sukanta"
+      },
+      {
+        "family": "Saathof",
+        "given": "Rudolf"
+      }
+    ],
+    "container-title": "Artificial Intelligence for the Earth Systems",
+    "id": "pierzyna2025",
+    "issue": "2",
+    "issued": {
+      "date-parts": [
+        [
+          2025,
+          4
+        ]
+      ]
+    },
+    "title": "OTCliM: Generating a near-surface climatology of optical turbulence strength ($C_n^2$) using gradient boosting",
+    "title-short": "OTCliM",
+    "type": "article-journal",
+    "volume": "4"
+  },
+  {
+    "DOI": "10.1175/AIES-D-25-0111.1",
+    "ISSN": "2769-7525",
+    "author": [
+      {
+        "family": "Baki",
+        "given": "Harish"
+      },
+      {
+        "family": "Pierzyna",
+        "given": "Maximilian"
+      },
+      {
+        "family": "Basu",
+        "given": "Sukanta"
+      }
+    ],
+    "container-title": "Artificial Intelligence for the Earth Systems",
+    "id": "baki2026",
+    "issue": "4",
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          10
+        ]
+      ]
+    },
+    "publisher": "American Meteorological Society",
+    "title": "S2G Deep Interpolation: A Deep Learning Framework for Generating High-Resolution Wind Gust Fields from Sparse Mesonet Observations",
+    "title-short": "S2G Deep Interpolation",
+    "type": "article-journal",
+    "volume": "5"
+  },
+  {
+    "DOI": "10.48550/arXiv.2604.09346",
+    "author": [
+      {
+        "family": "Pierzyna",
+        "given": "Maximilian"
+      },
+      {
+        "family": "Basu",
+        "given": "Sukanta"
+      },
+      {
+        "family": "Saathof",
+        "given": "Rudolf"
+      }
+    ],
+    "container-title": "arXiv",
+    "id": "pierzyna2026",
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          4
+        ]
+      ]
+    },
+    "keyword": "selected",
+    "status": "preprint, under review",
+    "title": "OTProf: Estimating high-resolution profiles of optical turbulence ($C_n^2$) from reanalysis using deep learning",
+    "title-short": "OTProf",
+    "type": "article-journal"
+  },
+  {
+    "DOI": "10.48550/arXiv.2510.13722",
+    "author": [
+      {
+        "family": "Saccardi",
+        "given": "Carlo"
+      },
+      {
+        "family": "Pierzyna",
+        "given": "Maximilian"
+      },
+      {
+        "literal": "others"
+      }
+    ],
+    "container-title": "AI for science workshop, conference on neural information processing systems (NeurIPS 2025)",
+    "id": "saccardi2025",
+    "issued": {
+      "date-parts": [
+        [
+          2025,
+          12
+        ]
+      ]
+    },
+    "keyword": "selected",
+    "note": "non-archival workshop paper; also available as arXiv preprint",
+    "title": "Assessing the Geographic Generalization and Physical Consistency of Generative Models for Climate Downscaling",
+    "type": "paper-conference"
+  },
+  {
+    "DOI": "10.5194/egusphere-2026-2916",
+    "author": [
+      {
+        "family": "Pierzyna",
+        "given": "Maximilian"
+      }
+    ],
+    "container-title": "EGUsphere",
+    "id": "pierzyna2026b",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "keyword": "selected",
+    "status": "preprint, under review",
+    "title": "JAX-SCM v1.0: A modern atmospheric single-column model for boundary layer research",
+    "title-short": "JAX-SCM",
+    "type": "article-journal"
+  },
+  {
+    "DOI": "10.4233/uuid:3d9d6f7e-965d-4fe3-9881-bbf9fa9aef5c",
+    "author": [
+      {
+        "family": "Pierzyna",
+        "given": "Maximilian"
+      }
+    ],
+    "genre": "{{PhD}} dissertation",
+    "id": "pierzyna2026c",
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          9
+        ]
+      ]
+    },
+    "publisher": "Delft University of Technology",
+    "title": "Machine learning parameterizations of atmospheric optical turbulence for free-space optical communication",
+    "type": "thesis"
+  },
+  {
+    "DOI": "10.1117/12.3119066",
+    "abstract": "Atmospheric turbulence characterization is critical for the design and performance assessment of ground-to-satellite laser communication links. We present results from a multi-year measurement campaig",
+    "accessed": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          10
+        ]
+      ]
+    },
+    "author": [
+      {
+        "family": "Saathof",
+        "given": "Rudolf"
+      },
+      {
+        "family": "Pierzyna",
+        "given": "Maximilian"
+      },
+      {
+        "family": "Arvis",
+        "given": "Marguerite"
+      },
+      {
+        "family": "Wilson",
+        "given": "Keith M."
+      },
+      {
+        "family": "Jabet",
+        "given": "Frédéric"
+      },
+      {
+        "family": "Fouchier",
+        "given": "Marin"
+      },
+      {
+        "family": "Quatresooz",
+        "given": "Florian"
+      }
+    ],
+    "container-title": "Environmental Effects on Light Propagation and Adaptive Systems IX",
+    "id": "saathof2026",
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          11
+        ]
+      ]
+    },
+    "language": "en-US",
+    "page": "6",
+    "publisher": "SPIE",
+    "title": "Evaluation and comparison of measurement methods of optical turbulence",
+    "type": "paper-conference",
+    "volume": "14281"
+  }
+]

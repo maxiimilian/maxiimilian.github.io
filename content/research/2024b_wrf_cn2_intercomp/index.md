@@ -10,6 +10,7 @@ resources:
   title: "Comparision of $C_n^2$ (markers) observed at two levels with $C_n^2$ time series (line) estimated from mesoscale simulations using a variance-based parameterization."
 
 pubKey: 2024b_wrf_cn2_intercomp
+bibkey: pierzyna2024
 pubJournal: Applied Optics
 pubYear: 2024
 pubUrl: https://doi.org/10.1364/AO.519942

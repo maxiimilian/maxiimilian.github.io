@@ -10,6 +10,7 @@ resources:
   title: "Simulation of convective boundary layer using JAX-SCM. Initial profiles are from observations/soundings."
 
 pubKey: 2026b_jax_scm
+bibkey: pierzyna2026b
 pubJournal: arXiv (submitted to journal)
 pubYear: 2026
 pubUrl: https://arxiv.org/abs/2605.24544

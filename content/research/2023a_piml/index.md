@@ -10,6 +10,7 @@ resources:
   title: "The two components of our Π-ML approach: Combination of dimensional variables into non-dimensional Π-variables and the subsequent XGBoost ensemble training."
 
 pubKey: 2023a_piml
+bibkey: pierzyna2023a
 pubJournal: Optics Letters
 pubYear: 2023
 pubUrl: https://doi.org/10.1364/OL.492652

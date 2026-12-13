@@ -10,6 +10,7 @@ resources:
   title: "Proposed OTCliM approach to extrapolate a measured 1-year time series of optical turbulence strength (yellow) to multiple years (orange) based on ERA5 reference data (blue)."
 
 pubKey: 2025a_otclim
+bibkey: pierzyna2025
 pubJournal: Artifical Intelligence for the Earth Systems
 pubYear: 2025
 pubUrl: https://doi.org/10.1175/AIES-D-24-0076.1

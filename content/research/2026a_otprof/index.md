@@ -9,7 +9,8 @@ resources:
   src: combined.png
   title: "Comparison of estimated (a) profiles and (b+c) column-integrated astroclimate parameters against meoscale model baseline (Ref) and traditional analytical baseline (HV+W71)."
 
-pubKey: 2026a_otclim
+pubKey: 2026a_otprof
+bibkey: pierzyna2026
 pubJournal: arXiv (submitted to journal)
 pubYear: 2026
 pubUrl: https://arxiv.org/abs/2604.09346

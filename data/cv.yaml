@@ -1,0 +1,167 @@
+# Base CV -- the single master (personal_brand/data/cv.yaml).
+#   Applications: `uv run cv new NN_Company --from ../data` (run in cv/) copies this file and
+#     publications.bib into the application folder, where the copy is tailored and then frozen.
+#   Website: `make sync` (in personal_brand/) opens a diff against website/data/cv.yaml; you copy
+#     over by hand what belongs on the website. That copy lives in a PUBLIC repo: no phone number.
+#
+# Honesty rule: every line below is backed by a paper, repository, or record.
+# Lines marked VERIFY are things only you can confirm; fix or delete them before sending.
+#
+# ---- Writing text (rendered both as LaTeX and as HTML on the website) ----------------------
+# Conveniences: **bold**, *italic*, `code` (repo/software names), and % & # are escaped for you.
+# LaTeX that also works on the website: $math$ (MathJax), ~\cite{key}, ~ and \, (spaces),
+#   -- (en dash), {{Braces}} (stripped). Don't use macros from `preamble` in text: the website
+#   doesn't know them. `preamble` and `raw` blocks are LaTeX-only and skipped on the website.
+# YAML gotchas: quote a line with '...' if it STARTS with * or & or ` or contains ": " or " #".
+# Inside [a, b] or {k: v} flow brackets, commas split items: quote text that has commas.
+# Use single quotes (backslashes stay literal), or a block:  key: >-  (folded onto one line).
+#
+# ---- Section blocks (any combination, rendered in this order) ----------------------------
+#   text: paragraph
+#   skills: [{Category: a, b, c}, {Category: [a, b, c]}]  (list = joined with ", "; a list of
+#       one-key maps keeps the order on the website; {Cat: .., Cat: ..} works in LaTeX only)
+#   entries: [{title, org, location, start, end, notes: [..], bullets: [..]}]
+#       bullet = "plain text"  or  {Lead-in: text}  (lead-in printed bold with a full stop)
+#   projects: [{name, text, link}]  items: [{start, end, title, text}]
+#   publications: {note, keyword, full_list}   raw: LaTeX passed through unchanged
+#       keyword: list = papers with that keyword + papers you \cite; oldest = [1], newest = [n]
+#       full_list: true (with keyword) adds all publications on a last page; the note links there;
+#         numbers then follow the full list in both places
+# Add `hide: true` to any section or list entry to leave it out without deleting it.
+# Leave out `title` for a section without heading (used for the summary).
+
+font: libertinus   # libertinus, charter, garamond, crimson
+fontsize: 10pt
+bib: publications.bib
+preamble: |
+  % Cn2 (math letters use the body font via mathastext).
+  \newcommand{\Cn}{\ensuremath{C_n^2}}
+
+name: Maximilian Pierzyna
+headline: [AI Scientist for Atmospheric Flow Physics (PhD), Aerospace Engineer (MSc)]
+contact: 
+  - m.pierzyna@tudelft.nl
+  - github.com/mpierzyna
+  - mpier.eu
+keywords:  [machine learning, deep learning, surrogate modelling, physics-informed machine learning, AI-accelerated simulation, large-eddy simulation (LES), turbulence modelling, numerical weather prediction, simulation campaigns, high-performance computing (HPC), GPU, PyTorch, JAX, Python, transformers, super-resolution, uncertainty estimation, out-of-distribution generalization, distribution shift, model evaluation]
+
+sections:
+  - title:
+    text: >-
+      As a postdoctoral researcher at TU Delft, I work at the intersection of numerical and AI-based atmospheric flow modelling. My research spans compact, non-dimensional regression models ($\Pi$-ML~\cite{pierzyna2023a}), AI surrogates of numerical weather simulations (`OTProf`~\cite{pierzyna2026}), and differentiable flow solvers for physics-AI coupling (`JAX-SCM`~\cite{pierzyna2026b}). These models enable downstream engineering tasks to account for complex atmospheric turbulence. Across all my models, I aim for consistency with known physics and, where possible, evaluate them against real-world measurements and quantify their uncertainty.
+  - title: Skills
+    skills:
+      - AI modelling: 
+          - Surrogate models
+          - deep-learning architecture development
+          - physics consistency evaluation
+          - generalization/out-of-distribution studies
+          - addressing data distribution shifts
+          # - observation-to-observation models
+          - physical super-resolution/downscaling
+      - Atmospheric CFD: 
+          - "`JAX-SCM` (my own differentiable solver in JAX, like JAX-Fluids)"
+          - large-eddy simulations (LES) with DALES
+          - mesoscale simulations with WRF (unsteady RANS-type turbulence closure)
+      - Tech skills: Python, PyTorch, JAX, Linux sysadmin, SLURM, Docker, Git and GitHub, Hugging Face, agentic software design, TB-scale version-controlled data pipelines
+      - Languages: German (native), English (C2, proficient), Dutch (B2/C1, independent)
+
+  - title: Professional Experience
+    entries:
+      - title: Postdoctoral Researcher, Deep Learning for Atmospheric Turbulence
+        org: Faculty of Aerospace Engineering, Delft University of Technology
+        location: Delft, Netherlands
+        start: Oct 2026
+        end: Present
+        bullets:
+          - AI-based turbulence closures: Coupling `JAX-SCM` with deep-learning turbulence closure models to enable physics-constrained training against high-fidelity turbulence-resolving LES.
+          - Live turbulence forecasts: Deployed a technology preview of my `OTProf` turbulence surrogate model, providing live forecasts of optical turbulence in the Netherlands, updating every 6 hours.
+
+      - title: PhD Researcher, Machine Learning for Atmospheric Modelling
+        org: Department of Geoscience and Remote Sensing, Delft University of Technology
+        location: Delft, Netherlands
+        start: Aug 2022
+        end: Sep 2026
+        bullets:
+          # - AI surrogate of a weather model: Developed `OTProf` in PyTorch, a convolution-transformer model with grid-agnostic latent-space interpolation that predicts atmospheric turbulence profiles at 3$\times$ the input resolution, trained on numerical weather simulations. Distribution shift between training and production data is addressed through training strategy and bias correction. Results under review~\cite{pierzyna2026}.
+          - AI surrogate of a weather model: Developed `OTProf` in PyTorch~\cite{pierzyna2026}, a convolution-transformer that predicts atmospheric turbulence profiles at 3$\times$ the input resolution with a confidence estimate per prediction. Distribution shift between training and inference data is addressed through decoupled training and quantile mapping.
+          - HPC simulation campaigns: Built `wrf-massive` to run 100+ numerical weather simulations on the Dutch supercomputer Snellius, producing multi-year weather model output for AI training. Acquired a personal NWO Small Compute Grant to carry out the computations. 
+          - Evaluation and generalization: Evaluated models against real measurements. Ensured physical consistency (non-dimensional inputs, feature importance \cite{pierzyna2023a}, spectra, budget checks \cite{saccardi2025}) and assessed geographical out-of-distribution generalization.
+          - Managed Linux workstations: Set up and maintained three Linux workstations (software stacks, VPN, SLURM, Docker) for our five-person research group.
+          - Collaborations: Supported field campaigns with flow simulations (TNO, Aircision, TU Eindhoven); advised TU Eindhoven on meteorological instruments; advised Fraunhofer IOSB (Germany) on machine learning for turbulence. 
+          - Scientific outreach: Speaker at 6 international conferences (3 awards). Regular interaction with consortium partners (research and industry).
+
+      - title: Visiting Scientist
+        org: University at Albany, State University of New York
+        location: Albany, NY, USA
+        start: Sep 2024
+        end: Nov 2024
+        bullets:
+          - Wind gust nowcasting: Observation-based nowcasting (6\,h ahead) of wind gusts using Graph Neural Networks (GNNs).
+          # - Scientific outreach: Talks at University at Albany (Albany, NY) and Johns Hopkins University (Baltimore, MD).
+
+      # - title: Visiting Scientist
+      #   org: Fraunhofer Institute of Optronics, System Technologies and Image Exploitation (IOSB)
+      #   location: Ettlingen, DE
+      #   start: Jan 2024
+
+  - title: Selected {{Open-Source}} Projects
+    projects:
+      - {name: JAX-SCM, text: "Differentiable, one-dimensional atmospheric flow solver in JAX for training AI turbulence closures, verified against three standard benchmark cases.", link: github.com/mpierzyna/jax_scm}
+      - {name: OTProf, text: "PyTorch AI surrogate model of a numerical weather model, targeting high-resolution profiles of atmospheric turbulence. Weights on Hugging Face. Tech preview live.", link: otprof.mpier.eu}
+      # - {name: wrf-massive, text: "Flexible, scaleable framework to automate running 100+ numerical weather simulations on HPCs. Outputs stored in AI-ready zarr storage. Generated training data for `OTProf`. Code on GitHub.", link: github.com/mpierzyna/wrf-massive}
+      - {name: wrf-massive, text: "Automates running 100+ numerical weather simulations on HPC clusters with AI-ready zarr output.", link: github.com/mpierzyna/wrf-massive}
+
+  - title: Education
+    entries:
+      - title: "Doctor of Philosophy (PhD), with highest distinction (cum laude)"
+        org: Delft University of Technology
+        location: Delft, Netherlands
+        start: Aug 2022
+        end: Sep 2026
+        notes:
+          - Awarded 28 Sep 2026; cum laude is the highest PhD distinction at TU Delft
+          - 'Dissertation: *Machine learning parameterizations of atmospheric optical turbulence for free-space optical communication*~\cite{pierzyna2026c}'
+          # - NCAR Advanced Study Program Summer Colloquium, Boulder, CO, USA (Jul 2023)
+      - title: Master of Science (MSc), Aerospace Engineering, with honours
+        org: Technical University of Braunschweig
+        location: Braunschweig, Germany
+        start: Oct 2019
+        end: Jul 2022
+        notes:
+          - 'Thesis: *Characterisation of on-orbit fragmentation events based on TLE data*'
+          - Erasmus+ exchange semester at KTH Royal Institute of Technology, Stockholm, Sweden (Aug 2020 -- Jan 2021)
+      # - title: Bachelor of Science (BSc), Mechanical Engineering
+      #   org: Technical University of Braunschweig
+      #   location: Braunschweig, Germany
+      #   start: Oct 2015
+      #   end: Sep 2019
+
+  - title: Selected Publications
+    publications:
+      note: >-
+        5 peer-reviewed journal articles (4 as first author), 
+        2 conference papers (1 as first author), 
+        2 preprints, 
+        PhD dissertation.
+      keyword: selected   # only .bib entries with keywords = {selected}; drop the line to print all
+      full_list: false
+
+  - title: Awards and Grants
+    items:
+      - {start: 2025, end: 2027, title: NWO Small Compute Applications, text: "100k CPU-hours and 200k GPU-hours on SURF Snellius (EINF-15953)"}
+      - {start: 2025, title: Best Student Poster, text: AMS Boundary Layers and Turbulence Meeting}
+      - {start: 2024, title: Best Student Paper, text: Optica Imaging Congress}
+      - {start: 2023, title: "Editors' Pick", text: '$\Pi$-ML framework, *Optics Letters*~\cite{pierzyna2023a}'}
+      - {start: 2023, title: Best Student Paper, text: SPIE Remote Sensing}
+
+  - title: Leadership and Volunteering
+    items:
+      # - {start: 2025, end: 2026, title: Climate Fresk, text: facilitator of climate science workshops}
+      - {start: 2021, end: 2025, title: Erasmus Student Network Germany, text: management roles in national and international teams}
+      - {start: 2023, end: 2024, title: L.G. Snellius study association, text: "board member representing PhD candidates"}
+
+  - title: Professional Activities
+    skills:
+      - Peer review: Quarterly Journal of the Royal Meteorological Society, Journal of the European Meteorological Society, Optics Express, Optics Letters
+      - Networks: Buys Ballot Research School (Boundary Layer Turbulence), AIMET-NL -- AI for Meteorology and Climate
