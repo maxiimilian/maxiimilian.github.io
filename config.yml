@@ -42,7 +42,7 @@ params:
   displayFullLangName: true
   profileMode:
     enabled: true
-    subtitle:  "curious about modelling atmospheric turbulence 💨 with data-driven methods 📊"
+    subtitle:  "Postdoc @ TU Delft, working on a neural atmospheric turbulence closures <br/> for laser satellite communication."
     imageUrl: "/img/foto_me.jpg"
     vcardQrUrl: "/img/vcard_qr.png"
     imageWidth: 300
@@ -75,3 +75,8 @@ params:
     - "js/custom.js"
 
 
+security:
+  # Hugo >= 0.170 denies HTML content files by default; we have some (e.g. content/agenda.html).
+  allowContent:
+    - '^text/markdown$'
+    - '^text/html$'
