@@ -163,5 +163,10 @@ sections:
 
   - title: Professional Activities
     skills:
-      - Peer review: Quarterly Journal of the Royal Meteorological Society, Journal of the European Meteorological Society, Optics Express, Optics Letters
+      - Peer review: 
+          - Journal of the European Meteorological Society (1)
+          - Optics Express (2)
+          - Optics Letters (1)
+          - Quarterly Journal of the Royal Meteorological Society (1)
+          - Scientific Reports (1)
       - Networks: Buys Ballot Research School (Boundary Layer Turbulence), AIMET-NL -- AI for Meteorology and Climate
